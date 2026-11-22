@@ -1,0 +1,62 @@
+{
+ "work": "松本竣介 詩篇（『画家の詩、詩人の絵 絵は詩のごとく、詩は絵のごとく』より）",
+ "work_id": "matsumoto-shunsuke-40a5d158",
+ "repo": "undefined/matsumoto-shunsuke-40a5d158",
+ "author": "松本竣介",
+ "yomi": "",
+ "category": "詩",
+ "kind": "kashu",
+ "description": {
+  "kind": "詩",
+  "era": "",
+  "author": "松本竣介",
+  "desc": "松本竣介の詩 1 篇。『画家の詩、詩人の絵 絵は詩のごとく、詩は絵のごとく』（青幻舎、2015）に収められた作品のうち、青空文庫に本文がある作品を集めたもの（この本の全体ではない）。"
+ },
+ "editions": [
+  {
+   "pid": "aozora",
+   "title": "画家の詩、詩人の絵　絵は詩のごとく、詩は絵のごとく",
+   "editor": "",
+   "series": "",
+   "publisher": "青幻舎",
+   "year": 2015,
+   "pages": "",
+   "url": "https://www.aozora.gr.jp/cards/002051/card59538.html",
+   "label": "青空文庫",
+   "note": "青空文庫のテキスト（入力: かな　とよみ、校正: 村並秀昭）による"
+  }
+ ],
+ "status": "未校正",
+ "license": {
+  "text": "本文はパブリックドメイン。大意と注は CC BY 4.0"
+ },
+ "poems": [],
+ "translation": null,
+ "base": "青空文庫のテキスト（入力: かな　とよみ、校正: 村並秀昭）を底本とした。青空文庫の底本は『画家の詩、詩人の絵　絵は詩のごとく、詩は絵のごとく』（青幻舎、2015）。行分けは青空文庫のまま。",
+ "gyo": true,
+ "blocks": [
+  {
+   "id": "matsumoto-shunsuke-40a5d158-000001",
+   "pid": "",
+   "pages": [],
+   "no": 1,
+   "vol": "",
+   "kotobagaki": "",
+   "author": "",
+   "text": "絵筆をかついでとぼとぼと荒野の中をさまよへば初めて知つた野中に天に続いた道がある自分の心に独りごといひながら私は天に続いた道を行く",
+   "sachu": "",
+   "poems": [],
+   "notes": [],
+   "lb": [
+    7,
+    12,
+    22,
+    31,
+    40,
+    54
+   ],
+   "form": "poem",
+   "dai": "天に続く道"
+  }
+ ]
+}
